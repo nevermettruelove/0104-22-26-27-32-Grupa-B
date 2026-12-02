@@ -27,7 +27,7 @@
     btnMotyw.addEventListener('click', function () {
       document.body.classList.toggle('jasny-motyw');
       const czyJasny = document.body.classList.contains('jasny-motyw');
-      btnMotyw.textContent = czyJasny ? 'Ciemny motyw' : 'Jasny motyw';
+      btnMotyw.textContent = czyJasny ?'Ciemny motyw' : 'Jasny motyw';
     });
 
 
