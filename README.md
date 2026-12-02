@@ -1,4 +1,4 @@
-# 🌐 Projekt Strony Internetowej – [Nazwa Projektu / Temat]
+# 🌐 Projekt Strony Internetowej – [Fanpage]
 
 Repozytorium zawiera pliki źródłowe projektów stron internetowych wykonanych w ramach zajęć z przedmiotu **[Zagadnienia programowania]**. 
 
@@ -16,12 +16,17 @@ Poniżej znajduje się podział plików na poszczególnych autorów:
 │   ├── style.css
 │   └── script.js
 │
-├── 📁 [Imie_Nazwisko_Kolegi_1]/     # Projekt przesłany w imieniu kolegi
+├── 📁 Mikolaj_Romanik/     # Projekt przesłany w imieniu kolegi
 │   ├── index.html
 |   ├── style.css
 │   └── script.js
 │
-├── 📁 [Imie_Nazwisko_Kolegi_2]/     # Projekt przesłany w imieniu kolegi
+├── 📁 Jakub_Starzyk/     # Projekt przesłany w imieniu kolegi
+│   ├── index.html
+|   ├── style.css
+│   └── script.js
+|
+├── 📁 Szymon_Ziemba/     # Projekt przesłany w imieniu kolegi
 │   ├── index.html
 |   ├── style.css
 │   └── script.js
