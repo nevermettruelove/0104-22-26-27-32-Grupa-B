@@ -11,22 +11,22 @@ Repozytorium zawiera pliki źródłowe projektów stron internetowych wykonanych
 Poniżej znajduje się podział plików na poszczególnych autorów:
 
 ```text
-├── 📁 Aleksander_Sobarnia/       # Główny projekt autora repozytorium
+├── 📁 0104 Aleksander Sobarnia B/       # Główny projekt autora repozytorium
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
 │
-├── 📁 Mikolaj_Romanik/     # Projekt przesłany w imieniu kolegi
+├── 📁 0104 Mikolaj Romanik B/     # Projekt przesłany w imieniu kolegi
 │   ├── index.html
 |   ├── style.css
 │   └── script.js
 │
-├── 📁 Jakub_Starzyk/     # Projekt przesłany w imieniu kolegi
+├── 📁 0104 Jakub Starzyk B/     # Projekt przesłany w imieniu kolegi
 │   ├── index.html
 |   ├── style.css
 │   └── script.js
 |
-├── 📁 Szymon_Ziemba/     # Projekt przesłany w imieniu kolegi
+├── 📁 0104 Szymon Ziemba B/     # Projekt przesłany w imieniu kolegi
 │   ├── index.html
 |   ├── style.css
 │   └── script.js
